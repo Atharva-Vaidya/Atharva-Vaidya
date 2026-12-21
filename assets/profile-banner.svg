@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+<title id="title">Atharva Vaidya</title>
+<desc id="desc">Backend engineering, applied AI and C++ programming. A layered processor and circuit traces on a navy background.</desc>
+<defs>
+  <linearGradient id="bg" x1="0%" x2="100%" y1="0%" y2="0%"><stop stop-color="#071528"/><stop offset="1" stop-color="#0c264b"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#0a728c" stop-opacity=".59"/><stop offset="1" stop-color="#0c264b" stop-opacity="0"/></radialGradient>
+  <linearGradient id="top" x1="0%" x2="100%" y1="0%" y2="100%"><stop stop-color="#156197"/><stop offset="1" stop-color="#0e344f"/></linearGradient>
+  <linearGradient id="fade"><stop stop-color="#071528"/><stop offset=".55" stop-color="#071528" stop-opacity=".94"/><stop offset="1" stop-color="#071528" stop-opacity="0"/></linearGradient>
+  <clipPath id="frame"><rect width="1200" height="260" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="260" fill="url(#bg)"/>
+  <ellipse cx="956" cy="132" rx="320" ry="234" fill="url(#halo)"/>
+  <g fill="none" stroke="#73d3ff" stroke-opacity=".105"><path d="M300 0l520 260M300 260L820 0"/><path d="M342 0l520 260M342 260L862 0"/><path d="M384 0l520 260M384 260L904 0"/><path d="M426 0l520 260M426 260L946 0"/><path d="M468 0l520 260M468 260L988 0"/><path d="M510 0l520 260M510 260L1030 0"/><path d="M552 0l520 260M552 260L1072 0"/><path d="M594 0l520 260M594 260L1114 0"/><path d="M636 0l520 260M636 260L1156 0"/><path d="M678 0l520 260M678 260L1198 0"/><path d="M720 0l520 260M720 260L1240 0"/><path d="M762 0l520 260M762 260L1282 0"/><path d="M804 0l520 260M804 260L1324 0"/><path d="M846 0l520 260M846 260L1366 0"/><path d="M888 0l520 260M888 260L1408 0"/><path d="M930 0l520 260M930 260L1450 0"/><path d="M972 0l520 260M972 260L1492 0"/><path d="M1014 0l520 260M1014 260L1534 0"/><path d="M1056 0l520 260M1056 260L1576 0"/><path d="M1098 0l520 260M1098 260L1618 0"/><path d="M1140 0l520 260M1140 260L1660 0"/><path d="M1182 0l520 260M1182 260L1702 0"/><path d="M1224 0l520 260M1224 260L1744 0"/><path d="M1266 0l520 260M1266 260L1786 0"/><path d="M1308 0l520 260M1308 260L1828 0"/><path d="M1350 0l520 260M1350 260L1870 0"/><path d="M1392 0l520 260M1392 260L1912 0"/><path d="M1434 0l520 260M1434 260L1954 0"/><path d="M1476 0l520 260M1476 260L1996 0"/></g>
+  <g fill="none" stroke="#4593cc" stroke-width="1.8" opacity=".82" stroke-linejoin="round"><path d="M864 137l-52-26h-59l-49-24h-54M855 148l-74-37h-42l-38 19h-51M827 146l-43 22h-53l-48 24h-65M927 199l-81 40h-79M1066 124l78-39h56M1068 145l46 23h37l49 25M1034 200l65 32h83M1025 90l104-52h71M911 76l-94-47h-69M1019 81l38-19v-23l60-30"/></g>
+  <g fill="#071c34" stroke="#67d8ed" stroke-width="2"><circle cx="650" cy="87" r="3.7"/><circle cx="650" cy="130" r="3.7"/><circle cx="618" cy="192" r="3.7"/><circle cx="767" cy="239" r="3.7"/><circle cx="1182" cy="232" r="3.7"/><circle cx="748" cy="29" r="3.7"/><circle cx="1117" cy="9" r="3.7"/><circle cx="1144" cy="85" r="3.7"/><circle cx="1151" cy="168" r="3.7"/><circle cx="784" cy="168" r="3.7"/><circle cx="812" cy="111" r="3.7"/><circle cx="1057" cy="39" r="3.7"/></g>
+  <rect width="800" height="260" fill="url(#fade)"/>
+  <g transform="translate(950 161)" stroke-linejoin="round">
+  <path d="M-132 0v14l132 66 132-66V0L0 66Z" fill="#123e6e" stroke="#4f8fc4" stroke-width="1.6"/>
+  <path d="M0 66v14l132-66V0Z" fill="#061831" opacity=".50"/>
+  <path d="M-132 0L0-66 132 0 0 66Z" fill="#0b2c53" stroke="#4f8fc4" stroke-width="2"/>
+  <path d="M-114 0L0-57 114 0 0 57Z" fill="none" stroke="#4f8fc4" stroke-opacity=".35" stroke-width="1.1"/>
+  <path d="M-112 17l21 10m6 3 6 3m6 3 6 3M80 33l26-13" stroke="#a0edff" stroke-linecap="round" stroke-width="3"/>
+</g>
+  <g transform="translate(950 125)" stroke-linejoin="round">
+  <path d="M-132 0v14l132 66 132-66V0L0 66Z" fill="#174d7d" stroke="#55b5ed" stroke-width="1.6"/>
+  <path d="M0 66v14l132-66V0Z" fill="#061831" opacity=".50"/>
+  <path d="M-132 0L0-66 132 0 0 66Z" fill="#114475" stroke="#55b5ed" stroke-width="2"/>
+  <path d="M-114 0L0-57 114 0 0 57Z" fill="none" stroke="#55b5ed" stroke-opacity=".35" stroke-width="1.1"/>
+  <path d="M-112 17l21 10m6 3 6 3m6 3 6 3M80 33l26-13" stroke="#a0edff" stroke-linecap="round" stroke-width="3"/>
+</g>
+  <g transform="translate(950 89)" stroke-linejoin="round">
+  <path d="M-132 0v14l132 66 132-66V0L0 66Z" fill="#166c92" stroke="#83e7fa" stroke-width="1.6"/>
+  <path d="M0 66v14l132-66V0Z" fill="#061831" opacity=".50"/>
+  <path d="M-132 0L0-66 132 0 0 66Z" fill="url(#top)" stroke="#83e7fa" stroke-width="2"/>
+  <path d="M-114 0L0-57 114 0 0 57Z" fill="none" stroke="#83e7fa" stroke-opacity=".35" stroke-width="1.1"/>
+  <path d="M-112 17l21 10m6 3 6 3m6 3 6 3M80 33l26-13" stroke="#a0edff" stroke-linecap="round" stroke-width="3"/>
+</g>
+  <g fill="none" stroke="#e3fcff" stroke-linecap="round" stroke-linejoin="round" stroke-width="7.5">
+    <path d="M926 77l-25 12 25 12M974 77l25 12-25 12M961 67l-22 44"/>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <path d="M56 60h43" stroke="#61d6ea" stroke-width="4" stroke-linecap="round"/>
+    <text x="115" y="66" font-size="18" font-weight="600" letter-spacing="3.1" fill="#80deee">COMPUTER ENGINEERING</text>
+    <text x="52" y="150" font-size="78" font-weight="700" letter-spacing="-2.2" fill="#f6faff">Atharva Vaidya</text>
+    <text x="56" y="205" font-size="26" fill="#c3d6e9">Backend systems  ·  Applied AI  ·  C++</text>
+  </g>
+</g>
+</svg>

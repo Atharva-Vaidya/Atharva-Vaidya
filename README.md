@@ -1,39 +1,65 @@
-# Hi, I'm Atharva Vaidya
+<img src="./assets/profile-banner.svg" width="100%" alt="Atharva Vaidya — Computer Engineering · Backend systems · Applied AI · C++" />
 
-Computer Engineering undergraduate at JSPM's Rajarshi Shahu College of Engineering, Pune (2024–2028).
+<p align="center">
+  <a href="https://www.linkedin.com/in/atharva-vaidya-31299a320/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="https://codeforces.com/profile/atharvavaidya"><strong>Codeforces</strong></a> &nbsp; · &nbsp;
+  <a href="https://leetcode.com/u/atharva_vaidya/"><strong>LeetCode</strong></a>
+</p>
 
-I'm interested in backend engineering, full-stack development, competitive programming, and building practical AI-enabled applications.
+I study Computer Engineering at **JSPM’s Rajarshi Shahu College of Engineering, Pune** (Class of 2028). As **President of Coding Club RSCOE**, I organize hackathons, coding contests and peer learning sessions.
 
-- **CGPA:** 9.88
-- **Leadership:** President, Coding Club RSCOE
-- **Competitive programming:** Codeforces Pupil
-- **Hackathons:** 2nd place at VORTEXA 3.0
-- **Certifications:** Microsoft Azure AI Apps and Agents Developer Associate, Microsoft Azure Fundamentals, Azure AI Fundamentals, and MongoDB Associate Developer (Python)
+I like building software that handles the details people run into in real life, from disputing a proposed resolution to finding a compatible charger on a road trip.
 
-[LinkedIn](https://www.linkedin.com/in/atharva-vaidya-31299a320/) · [Codeforces](https://codeforces.com/profile/atharvavaidya) · [LeetCode](https://leetcode.com/u/atharva_vaidya/)
+| Academics | Competitive programming | VORTEXA 3.0 |
+| :---: | :---: | :---: |
+| **9.88 CGPA** | **[Codeforces Pupil](https://codeforces.com/profile/atharvavaidya)** | **2nd of 100 teams** |
 
-## Featured projects
+## Selected projects
 
-| Project | Overview | Repository |
-| --- | --- | --- |
-| **UpCurve** | Collaborative DSA learning platform with structured lessons, coding exercises, visualizations and 300+ student users. | Private team project |
-| **EduDisha** | AI-enabled cooperative training and employment ecosystem with training workflows, attendance, certification and job matching. | [Original team repository](https://github.com/ShashankPonna/NCCT-platform) |
-| **GovFix** | Multilingual voice-first civic grievance platform with rule-based case management, SLA escalation and citizen-verified resolution. Awarded 2nd place at VORTEXA 3.0. | [Original team repository](https://github.com/Sohampatil00/Vertexa-3.0-G-02) |
-| **EVConnect** | EV charging infrastructure intelligence, driver services and operator dashboard, using simulated chargers in the Pune pilot proof of concept. | [Original team repository](https://github.com/shikha-code404/Srujana_ai) |
-| **Talent AI / HireSpark** | AI-assisted candidate development, recruitment and talent discovery prototype. | [Repository](https://github.com/Atharva-Vaidya/talent-ai) |
+### [GovFix](https://github.com/Sohampatil00/Vertexa-3.0-G-02) &nbsp;·&nbsp; Civic grievance resolution
 
-The collaborative projects are linked to their original repositories to preserve team attribution and development history.
+Our team built a voice-first reporting system where citizens can accept a resolution or dispute it with the municipality. I worked on [audited case transitions](https://github.com/Sohampatil00/Vertexa-3.0-G-02/commit/6c8b334ab7975201047ec178dfe5ed0b4f44a16c) and [voice intake in English, Hindi and Marathi](https://github.com/Sohampatil00/Vertexa-3.0-G-02/commit/727a0e64dfff4920596d0e9eada9bbbd5f9e67de), including authenticated status checks.
 
-## Technical interests and tools
+`FastAPI` `PostgreSQL` `ElevenLabs` &nbsp; [My commits](https://github.com/Sohampatil00/Vertexa-3.0-G-02/commits/main/?author=Atharva-Vaidya)
 
-- **Programming:** C++, Python, C, SQL
-- **Application development:** React, TypeScript, Node.js, Express, FastAPI
-- **Data and AI:** PostgreSQL, MongoDB, Supabase, RAG and AI application integration
-- **Development tools:** Git, GitHub, Docker, Microsoft Azure
+### [EduDisha](https://github.com/ShashankPonna/NCCT-platform) &nbsp;·&nbsp; Training and employment
 
-## Competitive programming
+I led full-stack development in a six-person team connecting training institutes, learners and employers. I built an RFID and face-recognition attendance kiosk prototype and added [trainee summaries to employer search](https://github.com/ShashankPonna/NCCT-platform/commit/2aa1977be4275a32a463aef126d561c6edb972a1).
 
-I practice problem solving primarily in C++ and am currently strengthening my understanding of data structures and algorithms.
+`React` `Express` `Supabase` `ESP32-CAM` &nbsp; [My commits](https://github.com/ShashankPonna/NCCT-platform/commits/main/?author=Atharva-Vaidya)
 
-- [Codeforces profile](https://codeforces.com/profile/atharvavaidya)
-- [LeetCode profile](https://leetcode.com/u/atharva_vaidya/)
+### UpCurve &nbsp;·&nbsp; Interactive DSA learning
+
+I co-developed a learning platform used by **300+ students**. Learners can step through algorithm visualizations with English or Hinglish narration, then test their code against automated cases in the browser.
+
+`React` `TypeScript` `PostgreSQL` `Judge0` &nbsp; Private team repository
+
+### [EVConnect](https://github.com/shikha-code404/Srujana_ai) &nbsp;·&nbsp; EV charging in Pune
+
+For this proof of concept with simulated chargers, I added [vehicle profiles and compatible charger matching](https://github.com/shikha-code404/Srujana_ai/commit/94a77f2f4a22ce2b597850f02618a0007bcba4c5), [multi-stop trip planning](https://github.com/shikha-code404/Srujana_ai/commit/a2b6386d0f652ba958c7f957d96f8c09a12d71d0) and [scheduling tools for operators](https://github.com/shikha-code404/Srujana_ai/commit/b601020b25be2f241bcacfa51c736b0088c1a9dd).
+
+`PostgreSQL` `Docker` `OCPP simulation` &nbsp; [My commits](https://github.com/shikha-code404/Srujana_ai/commits/main/?author=Atharva-Vaidya)
+
+### [Talent AI / HireSpark](https://github.com/Atharva-Vaidya/talent-ai) &nbsp;·&nbsp; Recruitment and interview preparation
+
+This prototype brings résumé feedback, interview practice and recruiter dashboards into one application. My work included [login and routing fixes](https://github.com/Atharva-Vaidya/talent-ai/commit/42f083951f235e75577488a4b7c7fd1b7f192191) and a [dark mode toggle](https://github.com/Atharva-Vaidya/talent-ai/commit/2f04c97de04d330419ebb6cb1d2095cbe31c5091).
+
+`Next.js` `TypeScript` `Supabase` `Hugging Face` &nbsp; [Architecture and setup](https://github.com/Atharva-Vaidya/talent-ai#architecture)
+
+## Tools and technologies
+
+| Area | Tools |
+| --- | --- |
+| Programming | `C++` `Python` `C` `SQL` |
+| Web and APIs | `React` `TypeScript` `Node.js` `Express` `FastAPI` |
+| Data and AI | `PostgreSQL` `MongoDB` `Supabase` `RAG` |
+| Development and cloud | `Git` `GitHub` `Docker` `Microsoft Azure` |
+
+## Coding activity
+
+**December 2026 snapshot** &nbsp;·&nbsp; **33 commits** across EVConnect (19), EduDisha (9) and GovFix (5). On [LeetCode](https://leetcode.com/u/atharva_vaidya/), I’ve solved **51 problems in C++** and **9 in MySQL**.
+
+## Certifications
+
+- **Microsoft** · Azure AI Apps and Agents Developer Associate (AI-103), Azure AI Fundamentals (AI-900), Azure Fundamentals (AZ-900)
+- **MongoDB** · Associate Developer (Python)
