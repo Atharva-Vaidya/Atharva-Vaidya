@@ -28,11 +28,11 @@ I led full-stack development in a six-person team connecting training institutes
 
 `React` `Express` `Supabase` `ESP32-CAM` &nbsp; [My commits](https://github.com/ShashankPonna/NCCT-platform/commits/main/?author=Atharva-Vaidya)
 
-### UpCurve &nbsp;·&nbsp; Interactive DSA learning
+### [UpCurve](https://github.com/Atharva-Vaidya/UpCurve-Showcase) &nbsp;·&nbsp; Interactive DSA learning
 
-I co-developed a learning platform used by **300+ students**. Learners can step through algorithm visualizations with English or Hinglish narration, then test their code against automated cases in the browser.
+I co-developed a deployed learning platform used by **300+ students**, combining structured DSA lessons, interactive learning and programming practice.
 
-`React` `TypeScript` `PostgreSQL` `Judge0` &nbsp; Private team repository
+`React` `TypeScript` `PostgreSQL` `Supabase` &nbsp; [Project showcase](https://github.com/Atharva-Vaidya/UpCurve-Showcase)
 
 ### [EVConnect](https://github.com/shikha-code404/Srujana_ai) &nbsp;·&nbsp; EV charging in Pune
 
